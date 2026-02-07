@@ -56,7 +56,7 @@ function createBall() {
     let ball = document.createElement('div')
     ball.classList.add('ball')
     
-    let size = random(10, 40)
+    let size = random(20, 100)
     
     ball.style.width = size + 'px'
     ball.style.height = size + 'px'
